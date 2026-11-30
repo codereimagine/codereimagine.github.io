@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-puAJ4k17PJChyOS8l/AUCSQpGH2M0nwsmI7LUDva0Ns='; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <title>codereimagine</title>
 <meta name="description" content="A small lab building everyday tools the other way round — private by default, no accounts, no ads, fully open. Weather, time, the night sky, Earth's systems, network speed. A design study.">
 <meta name="theme-color" content="#09090b">
@@ -111,6 +112,8 @@ footer a{color:var(--dim);text-decoration:none;border-bottom:1px solid var(--car
 footer a:hover{color:var(--cyan)}
 @media (max-width:560px){header{padding:1.5rem 0 1.5rem}.grid{gap:18px}}
 @media (prefers-reduced-motion:reduce){.card,.card:hover{transition:none;transform:none}}
+/* card accents (classes, so the CSP needs no inline style attributes) */
+.ac-starnav{--a:#22d3ee}.ac-uptyme{--a:#d946ef}.ac-bewthr{--a:#f5a623}.ac-almanac{--a:#7fd9ff}.ac-velocity{--a:#00e5cf}
 </style>
 </head>
 <body>
@@ -126,31 +129,31 @@ footer a:hover{color:var(--cyan)}
   </header>
 
   <main class="grid">
-    <div class="card" style="--a:#22d3ee">
+    <div class="card ac-starnav">
       <div class="shot"><img src="screens/starnav.jpg" width="585" height="996" alt="starnav on a phone: a star field with heading guidance toward a chosen star" decoding="async"></div>
       <div class="top"><div class="badge">S</div><div class="nm">starnav</div></div>
       <div class="tag">Point at the sky — find what you're looking at. A night-sky navigator.</div>
       <div class="meta"><span class="ax">space</span><span class="lead" aria-hidden="true"></span><span class="links"><a class="rd" href="https://github.com/codereimagine/starnav#readme" aria-label="readme — starnav on GitHub"><i aria-hidden="true"></i>readme</a><a class="go" href="https://codereimagine.github.io/starnav/" aria-label="Open starnav">open ↗</a></span></div>
     </div>
-    <div class="card" style="--a:#d946ef">
+    <div class="card ac-uptyme">
       <div class="shot"><img src="screens/uptyme.jpg" width="585" height="996" alt="uptyme on a phone: the Orbit face with the sun and moon on a ring around the time" decoding="async"></div>
       <div class="top"><div class="badge">U</div><div class="nm">uptyme</div></div>
       <div class="tag">Your time, anywhere on Earth — a Clock dial or an Orbit ring.</div>
       <div class="meta"><span class="ax">time</span><span class="lead" aria-hidden="true"></span><span class="links"><a class="rd" href="https://github.com/codereimagine/uptyme#readme" aria-label="readme — uptyme on GitHub"><i aria-hidden="true"></i>readme</a><a class="go" href="https://codereimagine.github.io/uptyme/" aria-label="Open uptyme">open ↗</a></span></div>
     </div>
-    <div class="card" style="--a:#f5a623">
+    <div class="card ac-bewthr">
       <div class="shot"><img src="screens/bewthr.jpg" width="585" height="996" alt="bewthr on a phone: the Continuum face for Anchorage, Alaska — overcast now, rain by 9 PM, and the next 24 hours to scrub" loading="lazy" decoding="async"></div>
       <div class="top"><div class="badge">B</div><div class="nm">be<b>wthr</b></div></div>
       <div class="tag">The weather, shown as a real, living sky — day, night, stars and the true moon.</div>
       <div class="meta"><span class="ax">continuum</span><span class="lead" aria-hidden="true"></span><span class="links"><a class="rd" href="https://github.com/codereimagine/bewthr#readme" aria-label="readme — bewthr on GitHub"><i aria-hidden="true"></i>readme</a><a class="go" href="https://codereimagine.github.io/bewthr/" aria-label="Open bewthr">open ↗</a></span></div>
     </div>
-    <div class="card" style="--a:#7fd9ff">
+    <div class="card ac-almanac">
       <div class="shot"><img src="screens/almanac.jpg" width="585" height="996" alt="almanac on a phone: a glowing globe with Anchorage, Alaska marked and the Calibration instrument live" loading="lazy" decoding="async"></div>
       <div class="top"><div class="badge">A</div><div class="nm">almanac</div></div>
       <div class="tag">A living globe of Earth's systems — the planet, right now.</div>
       <div class="meta"><span class="ax">earth systems</span><span class="lead" aria-hidden="true"></span><span class="links"><a class="rd" href="https://github.com/codereimagine/almanac#readme" aria-label="readme — almanac on GitHub"><i aria-hidden="true"></i>readme</a><a class="go" href="https://codereimagine.github.io/almanac/" aria-label="Open almanac">open ↗</a></span></div>
     </div>
-    <div class="card" style="--a:#00e5cf">
+    <div class="card ac-velocity">
       <div class="shot"><img src="screens/velocity.jpg" width="585" height="996" alt="velocity on a phone: a completed speed test on a three-hand chronograph dial" loading="lazy" decoding="async"></div>
       <div class="top"><div class="badge">V</div><div class="nm">velocity</div></div>
       <div class="tag">A network speed test, built as one chronograph instrument.</div>
